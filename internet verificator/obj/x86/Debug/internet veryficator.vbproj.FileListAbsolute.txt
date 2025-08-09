@@ -1,0 +1,9 @@
+C:\Users\mathis.dame\AppData\Local\Temporary Projects\internet veryficator\obj\x86\Debug\internet_veryficator.Form1.resources
+C:\Users\mathis.dame\AppData\Local\Temporary Projects\internet veryficator\obj\x86\Debug\internet_veryficator.Resources.resources
+C:\Users\mathis.dame\AppData\Local\Temporary Projects\internet veryficator\obj\x86\Debug\internet veryficator.vbproj.GenerateResource.Cache
+C:\Users\mathis.dame\AppData\Local\Temporary Projects\internet veryficator\bin\Debug\internet verificator.exe
+C:\Users\mathis.dame\AppData\Local\Temporary Projects\internet veryficator\bin\Debug\internet verificator.pdb
+C:\Users\mathis.dame\AppData\Local\Temporary Projects\internet veryficator\bin\Debug\internet verificator.xml
+C:\Users\mathis.dame\AppData\Local\Temporary Projects\internet veryficator\obj\x86\Debug\internet verificator.exe
+C:\Users\mathis.dame\AppData\Local\Temporary Projects\internet veryficator\obj\x86\Debug\internet verificator.xml
+C:\Users\mathis.dame\AppData\Local\Temporary Projects\internet veryficator\obj\x86\Debug\internet verificator.pdb

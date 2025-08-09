@@ -1,0 +1,3 @@
+C:\Users\mathis.dame\documents\visual studio 2010\Projects\internet verificator\internet verificator\obj\x86\Debug\internet verificator.exe
+C:\Users\mathis.dame\documents\visual studio 2010\Projects\internet verificator\internet verificator\obj\x86\Debug\internet verificator.xml
+C:\Users\mathis.dame\documents\visual studio 2010\Projects\internet verificator\internet verificator\obj\x86\Debug\internet verificator.pdb

@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "internet verificator", "internet verificator\internet verificator.vbproj", "{D9E28CC6-29C3-407B-9766-2D192860ED12}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D9E28CC6-29C3-407B-9766-2D192860ED12}.Debug|x86.ActiveCfg = Debug|x86
+		{D9E28CC6-29C3-407B-9766-2D192860ED12}.Debug|x86.Build.0 = Debug|x86
+		{D9E28CC6-29C3-407B-9766-2D192860ED12}.Release|x86.ActiveCfg = Release|x86
+		{D9E28CC6-29C3-407B-9766-2D192860ED12}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
